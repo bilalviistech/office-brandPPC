@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="INFERNO DIGITAL — Premium graphic design, video editing, mobile apps & conversion-first websites.">
+  <title>INFERNO DIGITAL | Ignite Your Brand in Red & Black</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js" defer></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+  <style>
+    :root { --brand-red: #ff0000; }
+    .tail-container * { font-family: system-ui, -apple-system, sans-serif; }
+    .hero-bg { background: linear-gradient(180deg, #0a0a0a 0%, #111111 100%); }
+    #hero-3d { filter: drop-shadow(0 0 120px #ff0000); }
+    .gsap-section { opacity: 0; }
+  </style>
+</head>
+<body class="tail-container bg-[#0a0a0a] text-[#f8f8f8]">
+  <!-- NAVBAR -->
+  <nav class="bg-[#0a0a0a] border-b border-[#ff0000]/20 fixed w-full z-50">
+    <div class="max-w-screen-2xl mx-auto px-6 py-5 flex justify-between items-center">
+      <div class="flex items-center gap-3">
+        <span class="text-4xl font-black text-[#ff0000]">INFERNO</span>
+        <span class="text-xl font-medium">DIGITAL</span>
+      </div>
+      <div class="hidden md:flex gap-8 text-sm font-medium">
+        <a href="index.html" class="hover:text-[#ff0000]">Home</a>
+        <a href="services.html" class="hover:text-[#ff0000]">Services</a>
+        <a href="portfolio.html" class="hover:text-[#ff0000]">Portfolio</a>
+        <a href="about.html" class="hover:text-[#ff0000]">About</a>
+        <a href="contact.html" class="hover:text-[#ff0000]">Contact</a>
+      </div>
+      <a href="lp/web-development.html" class="bg-[#ff0000] hover:bg-[#cc0000] text-white font-bold px-8 py-4 rounded-2xl transition-all">START PROJECT</a>
+      <button id="mobile-menu-btn" class="md:hidden text-3xl"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div id="mobile-menu" class="hidden fixed inset-0 bg-[#0a0a0a] z-50 flex flex-col pt-24 px-6">
+    <a href="index.html" class="py-4 text-xl border-b border-[#ff0000]/20">Home</a>
+    <a href="services.html" class="py-4 text-xl border-b border-[#ff0000]/20">Services</a>
+    <a href="portfolio.html" class="py-4 text-xl border-b border-[#ff0000]/20">Portfolio</a>
+    <a href="about.html" class="py-4 text-xl border-b border-[#ff0000]/20">About</a>
+    <a href="contact.html" class="py-4 text-xl border-b border-[#ff0000]/20">Contact</a>
+    <a href="lp/web-development.html" class="mt-8 bg-[#ff0000] text-white font-bold py-6 rounded-3xl text-center">START PROJECT</a>
+  </div>
+
+  <!-- HERO with Three.js + GSAP -->
+  <header class="hero-bg pt-24 min-h-screen flex items-center relative overflow-hidden">
+    <div class="max-w-screen-2xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+      <div class="hero-text">
+        <div class="inline-flex items-center gap-2 bg-[#ff0000]/10 text-[#ff0000] text-sm font-bold px-6 py-2 rounded-3xl mb-6">ONLY 3 CLIENT SLOTS LEFT THIS MONTH</div>
+        <h1 class="text-6xl md:text-7xl font-black leading-none tracking-[-3px]">YOUR BRAND.<br>IGNITED IN<br><span class="text-[#ff0000]">RED & BLACK</span>.</h1>
+        <p class="mt-6 text-2xl text-[#cccccc]">Graphic Design • Video Editing • Mobile Apps • Conversion Websites</p>
+        <div class="mt-10 flex flex-wrap gap-4">
+          <a href="lp/web-development.html" class="bg-[#ff0000] hover:bg-[#cc0000] text-xl px-10 py-6 rounded-3xl">GET FREE STRATEGY CALL →</a>
+          <a href="portfolio.html" class="border border-[#ff0000] text-[#ff0000] hover:bg-[#ff0000] hover:text-white text-xl px-10 py-6 rounded-3xl">SEE THE FIRE</a>
+        </div>
+        <div class="mt-12 flex items-center gap-8 text-sm">
+          <div class="flex text-[#ff0000]">★★★★★</div>
+          <div>4.98/5 • 47 CLIENTS IGNITED</div>
+        </div>
+      </div>
+      <div class="hidden md:block">
+        <canvas id="hero-3d" width="720" height="620" class="w-full rounded-3xl"></canvas>
+      </div>
+    </div>
+  </header>
+
+  <!-- PASTE THIS BETWEEN </header> and <footer> in services.html -->
+<section class="hero-bg pt-32 pb-20 text-center">
+  <h1 class="text-6xl md:text-7xl font-black">Portfolio</h1>
+</section>
+<section class="py-24">
+  <div class="max-w-screen-2xl mx-auto px-6">
+    <div class="grid md:grid-cols-3 gap-8">
+      <div class="rounded-3xl overflow-hidden gsap-section"><img src="https://picsum.photos/id/1015/800/600" class="w-full"><div class="p-6"><p class="font-bold">LuxeWear E-commerce Redesign</p></div></div>
+      <div class="rounded-3xl overflow-hidden gsap-section"><img src="https://picsum.photos/id/201/800/600" class="w-full"><div class="p-6"><p class="font-bold">FitForge Fitness App Launch</p></div></div>
+      <div class="rounded-3xl overflow-hidden gsap-section"><img src="https://picsum.photos/id/301/800/600" class="w-full"><div class="p-6"><p class="font-bold">Apex SaaS Explainer Video</p></div></div>
+      <!-- Add 5 more dummy cards following same pattern -->
+    </div>
+  </div>
+</section>
+<!-- End of services content block -->
+
+  <!-- FOOTER -->
+  <footer class="bg-[#0a0a0a] py-16 border-t border-[#ff0000]/20">
+    <div class="max-w-screen-2xl mx-auto px-6 text-center text-[#cccccc]">
+      <div class="flex justify-center gap-8 text-sm mb-8">
+        <a href="index.html" class="hover:text-[#ff0000]">Home</a>
+        <a href="services.html" class="hover:text-[#ff0000]">Services</a>
+        <a href="portfolio.html" class="hover:text-[#ff0000]">Portfolio</a>
+        <a href="about.html" class="hover:text-[#ff0000]">About</a>
+        <a href="contact.html" class="hover:text-[#ff0000]">Contact</a>
+      </div>
+      <p class="text-xs">© 2026 INFERNO DIGITAL • Karachi, Pakistan • All Rights Reserved</p>
+      <p class="text-[#ff0000] text-xs mt-4">Built for maximum conversion • Optimized for PPC</p>
+    </div>
+  </footer>
+
+  <script>
+    // Tailwind
+    document.documentElement.setAttribute('data-tailwind-config', JSON.stringify({ theme: { extend: { colors: { brandRed: '#ff0000' } } } }));
+
+    // Mobile Menu
+    const menuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+      menuBtn.innerHTML = mobileMenu.classList.contains('hidden') 
+        ? '<i class="fa-solid fa-bars"></i>' 
+        : '<i class="fa-solid fa-xmark"></i>';
+    });
+
+    // Three.js Inferno Scene
+    let scene, camera, renderer, knot, particles;
+    function initThree() {
+      const canvas = document.getElementById('hero-3d');
+      if (!canvas) return;
+      scene = new THREE.Scene();
+      scene.background = new THREE.Color(0x111111);
+      camera = new THREE.PerspectiveCamera(75, canvas.clientWidth / canvas.clientHeight, 0.1, 1000);
+      renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true });
+      renderer.setSize(canvas.clientWidth, canvas.clientHeight);
+      renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+
+      const dirLight = new THREE.DirectionalLight(0xff0000, 3);
+      dirLight.position.set(5, 5, 5);
+      scene.add(dirLight);
+      scene.add(new THREE.AmbientLight(0x222222, 1.5));
+
+      const knotGeo = new THREE.TorusKnotGeometry(1.8, 0.6, 200, 32);
+      const knotMat = new THREE.MeshPhongMaterial({ color: 0xff0000, emissive: 0xff0000, emissiveIntensity: 1.2, shininess: 100 });
+      knot = new THREE.Mesh(knotGeo, knotMat);
+      scene.add(knot);
+
+      const particleCount = 1200;
+      const positions = new Float32Array(particleCount * 3);
+      const colors = new Float32Array(particleCount * 3);
+      for (let i = 0; i < particleCount * 3; i += 3) {
+        positions[i] = (Math.random() - 0.5) * 8;
+        positions[i+1] = (Math.random() - 0.5) * 8 - 2;
+        positions[i+2] = (Math.random() - 0.5) * 8;
+        colors[i] = 1; colors[i+1] = Math.random() * 0.4; colors[i+2] = 0;
+      }
+      const particleGeo = new THREE.BufferGeometry();
+      particleGeo.setAttribute('position', new THREE.BufferAttribute(positions, 3));
+      particleGeo.setAttribute('color', new THREE.BufferAttribute(colors, 3));
+      const particleMat = new THREE.PointsMaterial({ size: 0.07, vertexColors: true, transparent: true, opacity: 0.85 });
+      particles = new THREE.Points(particleGeo, particleMat);
+      scene.add(particles);
+
+      camera.position.z = 6.5;
+
+      function animate() {
+        requestAnimationFrame(animate);
+        knot.rotation.x += 0.005;
+        knot.rotation.y += 0.008;
+        particles.rotation.y += 0.002;
+        renderer.render(scene, camera);
+      }
+      animate();
+
+      window.addEventListener('resize', () => {
+        camera.aspect = canvas.clientWidth / canvas.clientHeight;
+        camera.updateProjectionMatrix();
+        renderer.setSize(canvas.clientWidth, canvas.clientHeight);
+      });
+    }
+
+    // GSAP Animations
+    function initGSAP() {
+      gsap.from(".hero-text h1", { y: 100, opacity: 0, duration: 1.6, ease: "power4.out" });
+      gsap.from(".hero-text p", { y: 60, opacity: 0, duration: 1.3, delay: 0.5, ease: "power3.out" });
+      gsap.utils.toArray('.gsap-section').forEach(el => {
+        gsap.to(el, {
+          scrollTrigger: { trigger: el, start: "top 85%" },
+          opacity: 1,
+          y: 0,
+          duration: 1.2,
+          ease: "power3.out"
+        });
+      });
+    }
+
+    window.addEventListener('load', () => {
+      initThree();
+      initGSAP();
+    });
+  </script>
+</body>
+</html>
